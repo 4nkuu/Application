@@ -1,8 +1,16 @@
-# Cultural Shift Analyzer
+# LinguaFlow - Cultural Shift Analyzer
 
 ## Overview
 
-The Cultural Shift Analyzer is a Streamlit-based web application designed to analyze linguistic and cultural evolution in text corpora over time. The application enables users to upload text documents with temporal metadata to explore patterns in language use, including n-gram frequency trends, topic modeling, sentiment analysis, and cultural shifts. This tool is particularly suited for analyzing book collections, historical documents, or any time-series text data to understand how language and themes evolve across different periods.
+LinguaFlow is a modern, visually-enhanced Streamlit web application designed to analyze linguistic and cultural evolution in text corpora over time. The application features a contemporary UI with gradient styling, interactive visualizations, and an intuitive user experience. Users can upload text documents with temporal metadata to explore patterns in language use, including n-gram frequency trends, topic modeling, sentiment analysis, and cultural shifts. This tool is particularly suited for analyzing book collections, historical documents, or any time-series text data to understand how language and themes evolve across different periods.
+
+## Recent Updates (October 30, 2025)
+
+- **Modern UI Redesign**: Implemented custom CSS with gradient styling, improved visual hierarchy, and modern card-based layouts
+- **Brand Update**: Renamed to "LinguaFlow" with new branding and design language
+- **Enhanced UX**: Added metric cards dashboard, improved tab navigation, and better visual feedback
+- **NLTK Fix**: Resolved tokenization issues by updating NLTK resource downloads to include punkt_tab and related models
+- **Sample Data Enhancement**: Expanded sample texts with richer content for better demonstration
 
 ## User Preferences
 
